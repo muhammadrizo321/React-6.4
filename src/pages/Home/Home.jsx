@@ -10,8 +10,8 @@ function Home() {
     if (loading) return <Loading/>
   return (
     <>
-      <Navbar/>
-      <main className="grow"></main>
+      
+      
       <div className="container">
         <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
 {data && data.map((product) => {
@@ -19,7 +19,7 @@ function Home() {
 })}
       </ul>
       </div>
-      <Footer/>
+      
     </>
   )
 }
