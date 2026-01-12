@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { baseAxsios } from "../api/baseAxios"
+import { baseAxios } from "../api/baseAxios"
 
 
 function useApi() {
@@ -10,7 +10,7 @@ function useApi() {
     const getData = async () => {
         setLoading(true)
 try {
-const respons = await baseAxsios()
+const respons = await baseAxios()
 setData(respons.data)
 } catch(error) {
 setError(error.message)

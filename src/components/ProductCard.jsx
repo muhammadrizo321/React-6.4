@@ -1,7 +1,14 @@
-
+import { useDispatch, useSelector } from "react-redux";
+import { addToCart } from "../features/productsSlice";
 
 function ProductCard({product}) {
-    const {image, title, description} = product
+const {image, title, description, price, id} = product;
+
+const dispatch = useDispatch()
+const addCart = ()=> {
+  dispatch(addToCart({...product}))
+}
+console.log(value)
   return (
     
       <li className="card bg-accent-content shadow-sm mt-5 ">
@@ -12,8 +19,9 @@ function ProductCard({product}) {
   <div className="card-body">
     <h2 className="card-title">{title}</h2>
     <p>{description.length > 200 ? description.slice(0, 200) + "..." : description}</p>
-    <div className="card-actions justify-end">
-      <button className="btn btn-primary">add card</button>
+    <div className="card-actions justify-between">
+      <span className="text-xl">$ {price} </span>
+      <button onClick={addCart} className="btn btn-primary">add card</button>
     </div>
   </div>
 </li>

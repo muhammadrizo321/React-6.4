@@ -1,7 +1,10 @@
 import axios from "axios";
 
- export const baseAxsios = axios.create({
-    baseURL: 'https://fakestoreapi.com/products',
-    timeout: 2000,
-   
-  });
+export const baseAxios = axios.create({
+  baseURL: "https://fakestores.onrender.com/api",
+  timeout: 5000,
+});
+
+  
+  ///https://fakestores.onrender.com/api
+  //

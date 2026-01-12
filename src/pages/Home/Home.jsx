@@ -6,8 +6,8 @@ import Loading from "../../components/Loading/Loading"
 
 
 function Home() {
-    const {data} = useApi()
-    if (Loading) return <Loading/>
+    const {data, loading} = useApi()
+    if (loading) return <Loading/>
   return (
     <>
       <Navbar/>
